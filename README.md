@@ -100,6 +100,7 @@ Current Maintainers
 -------------------
 
 - [Alan Mels](https://github.com/alanmels).
+- [Eli Lisseck](https://github.com/elisseck).
 
 Credits
 -------
